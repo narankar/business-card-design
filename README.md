@@ -26,7 +26,6 @@ If you're interested in my designs and animations, get in touch on [LinkedIn](ht
 The card design was thought up and made by me, Narankar Sehmi. You saw it here first.
 
 <a href="https://giphy.com/gifs/american-psycho-Jq1T4jCKm9039q2lEV"><img src="https://media.giphy.com/media/Jq1T4jCKm9039q2lEV/giphy.gif" width="480" alt="Patrick Bateman and his colleagues comparing business cards in American Psycho"></a>
-<br><sub>American Psycho (2000), via GIPHY</sub>
 
 ## Copyright
 
