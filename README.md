@@ -1,11 +1,8 @@
 # The hand-turned business card
 
-<a href="https://giphy.com/gifs/american-psycho-Jq1T4jCKm9039q2lEV"><img src="https://media.giphy.com/media/Jq1T4jCKm9039q2lEV/giphy.gif" width="480" alt="Patrick Bateman and his colleagues comparing business cards in American Psycho"></a>
-<br><sub>American Psycho (2000), via GIPHY</sub>
-
 My website, [narankar.com](https://www.narankar.com), is a personal page made to look like a business card. There is no homepage, just my card. Click it and a hand turns it over.
 
-I came up with the idea, designed it and made it, and first published it on 17 December 2026. You saw it here first.
+I came up with this design while thinking about how to make a personal website that is simple, yet different, and published it in December 2026.
 
 ![A hand comes in, lifts the business card, turns it over and sets it down on its back](images/hand-turns-the-card.gif)
 
@@ -26,7 +23,10 @@ If you're interested in my designs and animations, get in touch on [LinkedIn](ht
 
 ## Credits
 
-The card design was thought up and made by me, Narankar Sehmi.
+The card design was thought up and made by me, Narankar Sehmi. You saw it here first.
+
+<a href="https://giphy.com/gifs/american-psycho-Jq1T4jCKm9039q2lEV"><img src="https://media.giphy.com/media/Jq1T4jCKm9039q2lEV/giphy.gif" width="480" alt="Patrick Bateman and his colleagues comparing business cards in American Psycho"></a>
+<br><sub>American Psycho (2000), via GIPHY</sub>
 
 ## Copyright
 
