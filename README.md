@@ -1,6 +1,6 @@
 # The hand-turned business card
 
-My website, [narankar.com](https://www.narankar.com), is a personal page made to look like a business card. There is no homepage, just my card. Click it and a hand turns it over.
+My website, [narankar.com](https://www.narankar.com), is a personal page made to look like a business card. There is no homepage, just my card. Click it and a hand turns it over. If you click it enough, a robot may too.
 
 I came up with this design while thinking about how to make a personal website that is simple, yet different, and published it in December 2026.
 
